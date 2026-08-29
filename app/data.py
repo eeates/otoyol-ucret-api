@@ -2,6 +2,7 @@
 Yedek (fallback) veri modülü.
 KGM PDF'leri okunamazsa bu veriler kullanılır.
 """
+from __future__ import annotations
 from typing import Dict, List
 
 

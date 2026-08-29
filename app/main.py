@@ -1,6 +1,7 @@
 """
 Otoyol Geçiş Ücretleri API - Giriş/Çıkış istasyon bazlı fiyat sorgulama
 """
+from __future__ import annotations
 import logging
 from datetime import datetime
 from typing import Optional
